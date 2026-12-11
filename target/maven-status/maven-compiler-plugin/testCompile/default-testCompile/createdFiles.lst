@@ -1,2 +1,3 @@
 MobileAutomation\base\BaseTest.class
 MobileAutomation\pages\BaseTest.class
+MobileAutomation\tests\farmhouselogin.class
